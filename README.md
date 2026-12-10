@@ -4,7 +4,7 @@ A simple and interactive Calculator Web App built using HTML, CSS, and JavaScrip
 
 🚀 Live Demo
 
-"View Live Calculator" (YOUR_LIVE_DEMO_LINK)
+https://santosh3631.github.io/Calculator/
 
 ✨ Features
 
@@ -21,15 +21,6 @@ A simple and interactive Calculator Web App built using HTML, CSS, and JavaScrip
 - CSS3 – Styling and Layout
 - JavaScript – Functionality and DOM Manipulation
 
-📂 Project Structure
-
-Calculator/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-
 💻 How to Run
 
 1. Clone this repository.
@@ -44,7 +35,7 @@ Calculator/
 - Functions and Conditional Statements
 - Working with Operators
 - Handling User Input
-- CSS Flexbox and Grid
+- CSS Flexbox
 
 👨‍💻 Author
 
